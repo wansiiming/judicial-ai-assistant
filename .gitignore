@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+models/
+runs/
+output/
+outputs/
+*.bin
+*.safetensors
+*.pth
+.DS_Store
+Thumbs.db

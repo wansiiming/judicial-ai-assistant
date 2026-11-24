@@ -1,0 +1,17 @@
+# 实验2 RAG 法条检索增强与问答闭环 - 依赖清单
+# Python 3.13
+
+# LlamaIndex 核心
+llama-index-core
+llama-index-embeddings-huggingface
+llama-index-llms-huggingface
+
+# HuggingFace 生态
+transformers
+torch
+
+# 文档处理
+python-docx
+
+# 系统依赖
+# pywin32 (Windows COM，用于读取 .doc 文件)

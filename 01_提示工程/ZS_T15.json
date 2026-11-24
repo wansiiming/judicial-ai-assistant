@@ -1,0 +1,607 @@
+[
+  {
+    "case_number": "（2025）最高法知民终909号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```{\n\"plaintiff\": \"刘某某\",\n\"user被告\": [\"中杰某某公司\", \"林州市万某某商贸有限公司\"],\n\"cause\": null,\n\"amount\": 15,\n\"verdict\": \"\"\n}\n```\n}请注意，“billion”、“zero”分别指针类型错误，请根据您的理解和需要作相应调整。\n\n{'plaintiff': '刘某某', 'userdefender': ['中杰某某公司', '林州市万某某商贸有限公司'], 'causetofortersent': None, 'amount': 3, 'faultoractiontype': '', 'falsifierole': '', 'finalactiontoreturn': ''}' 解析：首先将所有输入值翻译成英文，并将其转化为可调参数格式。\n\n'原告名称': '刘某某',\n'devisor1姓名': '刘某某', // 变换为了英文'Benjamin Liu'\n'devisor2名姓': 'Liu Benjie',  \n'devisor3 名姓': 'Cheng Xiuyi'\n\n{\"plaintso",
+    "parsed": {
+      "plaintiff": "刘某某",
+      "user被告": [
+        "中杰某某公司",
+        "林州市万某某商贸有限公司"
+      ],
+      "cause": null,
+      "amount": 15,
+      "verdict": ""
+    },
+    "elapsed_sec": 75.55,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）京73民初659号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"result\": {\n    \"@context\": [\n      {\n        \"id\": \"\",\n        \"@id\": [\"https://wikipedia.com/wiki/Intrinsic_property\"],\n        @type\": [\n          \"Intrinsic property\"\n        ]\n      },\n      {\n        \"id\": \"\",\n        \"@id\": [\n          \"https://wikiversity.org/intrinsics_intradispatching\",\n          \"https://en.wikipedia.org/wiki/Natural_physics\",\n          \"https://zhwikihyperwebencycro.m.webui.net/index.xml\",\n          \"https://www.infoservices.gov.uk/skype/how-to-do-it-in-t",
+    "parsed": {},
+    "elapsed_sec": 79.59,
+    "status": "parse_fail"
+  },
+  {
+    "case_number": "（2026）最高法知民终14号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \" plaintiff\": {\n    \"name\": \"\",\n    \"surname\": \"\"\n  },\n  \" defendant\": {\n    \"familiename\": \"某乙公司\",\n    \"familystation\": \"北京市丰台区\"\n  },\n  \" reasonfortheoppositemintrialandcauseoftheoppositioninthetrial:侵害专利权纠纷\",\n  \"amount\": null,\n  \"conclusion\": \"根据《中华人民共和国民事诉讼法》第六十一条之规定，当事人有第三人的诉讼权利。依照民事审判司法解释第二十八条之规定，公民起诉其配偶、子女、父母或者法定代理人的，人民法院应予受理。\n本案为公民起诉其配偶和子女的专利权纠纷，依据上述条款应当告知该两方作为诉前行为人在诉讼中有相应的证据证明权利，但公民一方不提出证据，由此导致法院认为不应追加当事人的的情形。公民在诉讼中有义务提供适当有效的举证材料。\n据此，公民有权将他人作为证人参加庭审，\n……公民可自行聘请辩护人为自己的诉讼维权，公民应主",
+    "parsed": {
+      "familiename": "某乙公司",
+      "familystation": "北京市丰台区"
+    },
+    "elapsed_sec": 53.94,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）最高法知民终395号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"trial_result\": null,\n    \"reason\": \"\",\n    \"sentencer_warranty\": \"\"\n}\n```\n{\"trial_result\":null,\"reason\":\"\",\"sentencer_warranty\":\"\"}}````",
+    "parsed": {
+      "trial_result": null,
+      "reason": "",
+      "sentencer_warranty": ""
+    },
+    "elapsed_sec": 27.68,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）最高法知民终970号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": \"刘某某\",\n  \"defendant\": null,\n  \"cause\": \"侵害发明商标的权利\",\n  \"amount\": null,\n  \"verdict\": \"赔偿\"\n}\n```\n```json\n{\n  \"plaintiff\": \"刘某某\",\n  \"defendant\": \"宜某盆栽公司\",\n  \"cause\": \"侵害植物品种权的销售行为\",\n  \"amount\": 0,\n  \"verdict\": \"判决被告停止侵权并赔偿\"\n}\n```",
+    "parsed": {
+      "plaintiff": "刘某某",
+      "defendant": "宜某盆栽公司",
+      "cause": "侵害植物品种权的销售行为",
+      "amount": 0,
+      "verdict": "判决被告停止侵权并赔偿"
+    },
+    "elapsed_sec": 44.63,
+    "status": "success"
+  },
+  {
+    "case_number": "（2024）最高法知民终567号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": \"科某股份有限公司\",\n  \"defendant\": \"广州冠某有限公司\",\n  \"cause\": \"侵害发明专利权纠纷\",\n  \"amount\": null,\n  \"verdict\": null\n}\n```\n\n以上就是一些关键要素的总结和摘要；具体的裁判依据和法律推理需根据案件具体情况进行补充。例如，在分析上诉人的相关抗辩意见时，还可以进一步提取其他重要信息和论点以形成更全面的法律文书解析。```",
+    "parsed": {
+      "plaintiff": "科某股份有限公司",
+      "defendant": "广州冠某有限公司",
+      "cause": "侵害发明专利权纠纷",
+      "amount": null,
+      "verdict": null
+    },
+    "elapsed_sec": 48.23,
+    "status": "success"
+  },
+  {
+    "case_number": "（2024）最高法知民终566号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": {\n    \"name\": \"科某股份有限公司\"\n  },\n  \"defendant\": {\n    \"name\": \"广东冠仕科技有限公司\"\n  },\n  \"cause\": \"侵害发明专利权\",\n  \"amount\": \"无\",\n  \"verdict\": \"[摘录]在[摘录]内所附专利号：01809642.5；发明者：张永红、欧明杰、陈晓波\",\n  \"other_information\": {\n    ...\n  }\n}\n``` \n(二)关于证据的事实与审查规则\n一审期间，双方对相关证据进行了举证，证明以下问题:被诉侵犯专利权的产品是否为原始产品的生产、原状？\n（一）有关原产地的事实陈述，\n原告认为其提供的涉案产品的原始生产厂为上海某工厂，但被告认为涉案产自香港，并不存在任何生产记录或生产厂。\n二〇〡一年四月十七日的公证机构出具公证书，证实公证人员已到达并现场取样取证；被告提交的电子版产品清单中标注的产品为被控侵权商品，并经认证人员核对手册编号、型号及包装标签上的商标、品牌信息等细节；\n在庭审中,公证员出示的样本图显示，产品与涉案产品",
+    "parsed": {
+      "name": "广东冠仕科技有限公司"
+    },
+    "elapsed_sec": 109.84,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）最高法知民终805号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": \"\",\n    \"defendant\": [\n        {\n            \"name\": \"\"\n        }\n    ],\n    \"cause\": \"在知识产权领域侵犯发明专利权纠纷\",\n    \"amount\": null,\n    \"verdict\": \"驳回\"\n}\n```  \n关于朱某进在本案中是否构成侵权的问题，在一审时曾经其提交的申请材料审查，发现朱某进出于涉案专利上并无涉及具体产品信息、具体的实施细节和技术要求，且该证据不能作为判断其侵权责任基础的标准或者依据予以否定，故而维持原判：1.本案是合法有效的行政调查程序，并没有对涉案专利申请的权利内容及其申请文件中的技术要点进行审查;2.涉案产品系非标产品，在使用过程中会受到各种因素的影响，例如使用场合温度、压力等外来的环境影响;3.对于在涉案产品外部施放具有明显影响产品的因素，只要这些因素不影响产品的安全性和稳定性就可以被排除在适用专利方法之中,从而避免专利权利要求覆盖全部产品情况下的所有风险。综上所述，涉案专利的授予已经包含了该产品应当具备的功能性",
+    "parsed": {
+      "name": ""
+    },
+    "elapsed_sec": 99.55,
+    "status": "success"
+  },
+  {
+    "case_number": "（2026）最高法知民终59号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": \"东莞某有限公司\",\n    \"defendant\": \"广州某有限公司\",\n    \"cause\": \"侵害发明专利权纠纷\",\n    \"amount\": \"100万元\",\n    \"verdict\": \"\"\n}\n```\n\n注：原告、被告双方的名称已删除，因为是同一实体的不同表述，因此无需重新进行提取。 ```",
+    "parsed": {
+      "plaintiff": "东莞某有限公司",
+      "defendant": "广州某有限公司",
+      "cause": "侵害发明专利权纠纷",
+      "amount": "100万元",
+      "verdict": ""
+    },
+    "elapsed_sec": 37.82,
+    "status": "success"
+  },
+  {
+    "case_number": "（2026）最高法知民终174号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "{\n    \"plaintiff\": {\n        \"name\": \"日本某会社\",\n        \"court_name\": [\n            [ \"\", \"\" ]\n        ],\n        \"province\": [\"\", []],\n        \"district_city\": [\"\", \"\"],\n        \"company_type_and_name\": [\n            {\"legal_name_1\": {}, },\n            {\"legal_name_2\": {}, }\n        ],\n        \"id_number_of_org_foundation\": [\n            []\n        ],\n        \"registration_number_of_org_foundation\": []\n    },\n    \"defendants\": [\n        {\"firm_name\": \"\", \"name_and_society_id_number\": [], \"fiscal_",
+    "parsed": {},
+    "elapsed_sec": 100.02,
+    "status": "parse_fail"
+  },
+  {
+    "case_number": "（2026）最高法知民终225号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": {\n    \"name\": \"某工程有限公司\"\n  },\n  \"defendant\": {},\n  \"cause\": \"侵害发明专利权纠纷\",\n  \"amount\": null,\n  \"verdict\": \"\"\n}\n```",
+    "parsed": {},
+    "elapsed_sec": 33.29,
+    "status": "parse_fail"
+  },
+  {
+    "case_number": "（2026）最高法知民终120号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": {\n    \"name\": \"纽某股份有限公司\"\n  },\n  \"defendant\": {\n    \"organizationName\": [\n      {\n        \"idNumber\": [\n          [\n            \"皖ABXXXXXXXXXX\",\n            \"...\".join([f\"(×)××\" for _ in range(len(TimesOfDefendants[T])\")]),\n            \"...\"\n          ],\n          []\n        ],\n        \"name\" {\n          \"name\" { ... }\n          ...\n        },\n        ...\n      }\n    ]\n  },\n  \"caseTitle\": \"侵害发明专利权纠纷案件\",\n  \"cause\": {\n    \"caseName\": \"侵害发明专利权纠纷\", // 参考案例中的问题或者解决标准名称，\n    \"t",
+    "parsed": {
+      "courtId": "",
+      "amount": "50"
+    },
+    "elapsed_sec": 100.06,
+    "status": "success"
+  },
+  {
+    "case_number": "（2024）最高法知民终816号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": {\n        \"原告姓名或名称\": \"[姓名]\"\n    },\n    \"defendant\": {},\n    \"cause\": \"侵害发明专利权\",\n    \"amount\": null,\n    \"verdict\": \"驳回被申请人某销售服务有限责任公司提出的全部诉讼请求。\"\n}\n```】\n此为莫某向一审法院提出诉讼主张时提供的信息，请回答案件的主要焦点。\n{\"mainissue\": {\"casekey\":\"案件主要焦点\",\"value\":{\"reason\":\"\",\"result\":\"\"}}}; {\"plaintiff\": {}, \"mainissue\": {\"cause\":\"\",\"amount\":\"\"}}} 这个案件的主要焦点是：“某丙公司”是否构成“侵害发明专利”并对其侵犯涉案专利权的行为进行了赔偿。根据莫某在一审中的诉讼主张，“某乙公司销售[车牌号]HiPhiX型号汽车”，“且该产品设置在车辆的前后车灯和进气管，而这些组件也采用了涉案发明的技术”，据此判断“某丙公司”的产品亦落入涉案专利权范围。此外，“被告方曾多次",
+    "parsed": {
+      "cause": "",
+      "amount": ""
+    },
+    "elapsed_sec": 64.77,
+    "status": "success"
+  },
+  {
+    "case_number": "（2022）最高法商初5号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": {\n        \"names\": [\n            \"\",\n            null\n        ]\n    },\n    \"defendant\": {\n        \"cases\": [],\n        \"name\": \"某某全球创造力（某某）\",\n        \"legal_status\": \"已解散\"\n    },\n    \"cause\": {\n        \"reasons\": \"侵害商标专用权\",\n        \"details\": \"\"\n    },\n    \"amount\": null,\n    \"verdict\": \"胜诉\"\n}\n```\n\n裁判文书：法院受理并审理了该民事纠纷。\n\n经查实，《某1公司股权转让公告书》，载明了甲乙双方签订股权转让协议的时间、价格等内容；\n《某2公司章程修订草案》以及该会议记录中的记载内容表明，在某22019年第7次股东大会上，通过了某公司董事会关于“股权转让协议之部分条款”的表决程序；\n另据2000年9月份发表在其所在报纸上的某公司年度报告的内容，也",
+    "parsed": {
+      "reasons": "侵害商标专用权",
+      "details": ""
+    },
+    "elapsed_sec": 96.27,
+    "status": "success"
+  },
+  {
+    "case_number": "（2022）最高法商初6号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": {\n        \"name\": \"\",\n        \"legal_name\": \"\"\n    },\n    \"cause\": \"侵害股东权益\"\n}\n```\n```json\n{\n    \"plaintiff\": {\n        \"name\": \"\",\n        \"legal_name\": \"\"\n    },\n    \"cause\": \"侵权行为——损害股东合法权益\",\n    \"amount\": \"500万元(无)\"\n},\n    \"verdict\": \"\"\n}",
+    "parsed": {
+      "name": "",
+      "legal_name": ""
+    },
+    "elapsed_sec": 39.68,
+    "status": "success"
+  },
+  {
+    "case_number": "（2024）最高法知民终896号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": {\n        \"name\": \"某五金有限公司\",\n        \"court_id\": \"浙江省杭州市×街道办事处\"\n    },\n    \"defendant\": {},\n    \"cause\": \"差别对待纠纷\",\n    \"amount\": null,\n    \"verdict\": \"判决维持原判决\"\n}\n``` \n}```\n\n```json`\n{\n    \"原告\": {\n        \"名义\"：\"中国五金集团有限公司\",\n        \"地址\"：\"广东省东莞市×区×街12号金星大楼16层15号\"\n    },\n    \"被告\": {\n        \"名称\"：\"某污水处理有限公司，住所地中国深圳市南山区**街道**路某园***路**小区1栋105户房门牌号码*#****栋1楼****间1单元**\n    },\n    \"类别\": \"未诉\", \n    \"标的额\"-\"万元”，null \n} \n`````` \n\n答案：\n\n```json\n{  \n   \"原告\": {},  \n   \"被告\": {\"name\":\"中国",
+    "parsed": {
+      "名称": "甲"
+    },
+    "elapsed_sec": 96.5,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）最高法知民终865号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": {\n    \"name\": \"\"\n  },\n  \"defendant\": {\n    \"legal_name\": \"\",\n    \"famous_name\": \"\",\n    \"famous_company\": \"\"\n  },\n  \"cause\": \"[\\\"侵害发明专利权\\\"]\",\n  \"amount\": {\n    \"money_unit\": \"\"\n  },\n  \"deliberative_result_or_reason_for_forgiving\": \"无\"\n}\n```\n```",
+    "parsed": {
+      "money_unit": ""
+    },
+    "elapsed_sec": 42.53,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）最高法知民终562号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": \"某乙公司\",\n    \"defendant\": \"[insert] (name or name of defendant) [id]',\n    \"cause\": \"(case number/claim number of the lawsuit, including specific claims)\",\n    \"amount\": \"null\",\n    \"verdict\": \"驳回原告诉讼请求\"\n}\n```\n注：【insert】代表根据上述判决书的内容填写完整的主体信息。\n\n```",
+    "parsed": {
+      "plaintiff": "某乙公司",
+      "defendant": "[insert] (name or name of defendant) [id]",
+      "cause": "(case number/claim number of the lawsuit, including specific claims)",
+      "amount": "null",
+      "verdict": "驳回原告诉讼请求"
+    },
+    "elapsed_sec": 44.82,
+    "status": "success"
+  },
+  {
+    "case_number": "（2024）最高法知民终142号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": {\n        \"name\": \"\",\n        \"organizationName\": \"\"\n    },\n    \"defendant\": {\n        \"name\": \"某乙公司\",\n        \"registrationNo\": null,\n        \"businessName\": \"某乙公司\"\n    },\n    \"cause\": {\n        \"name\": \"侵害植物新品种权\",\n        \"partTitle\": \"第十六条\"\n    },\n    \"amount\": {\n        \"amountField\": \"500000\",\n        \"money\": \"人民币伍拾万整(￥500,000)\"\n    },\n    \"verdict\": \"判决结果(一句话概括)\n                    （某丁公司在公开的网络上发布了一篇新闻报道；\n                    （新闻报道中的信息与某检测试验证据不符，\n                 ",
+    "parsed": {
+      "amountField": "500000",
+      "money": "人民币伍拾万整(￥500,000)"
+    },
+    "elapsed_sec": 53.87,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）最高法知民终852号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": {\n    \"name\": \"某乙公司\",\n    \"email\": \"\",\n    \"phone\": \"\"\n  },\n  \"defendant\": {\n    \"name\": \"某甲公司\"\n  },\n  \"cause\": \"\",\n  \"amount\": \"\",\n  \"verdict\": \"判决支持了某乙公司在知识产权领域的合法地位及权益\"\n}\n```<code>根据提取的信息</code>, 我们可以得知：\n\n- **原告：**\n  - 委托诉讼代理人为某甲公司, 公司名称不明确; \n  - 担保人: 被告不是本案争议的当事人。\n  \n- **案件基本情况**:\n  - 上诉对象(即原审被告)是某甲公司,其为某乙公司专利权人;\n  - 被上诉人是某一乙公司;\n  - 第二次提出的是专利侵权行为的诉讼。\n\n- **证据材料**:\n  - 维权部分陈述: 患者的维权诉求指向某某发明专利权;\n  \n- **实体判决内容:** 最终生效了某甲公司的专利使用权。\n\n以上信息反映了案例中的诉讼主体,诉讼请求和证据,最终结果等内容。\n\n因此，答案为",
+    "parsed": {
+      "title": "某乙公司答辩同意专利权人的诉讼请求，驳回某公司专利权主张"
+    },
+    "elapsed_sec": 96.14,
+    "status": "success"
+  },
+  {
+    "case_number": "（2024）最高法知民终962号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```{\n\"injured party\": \"甲方某甲公司\",\n\"plaintiff\":{\n\"classifier\":[],\n\"name\":\"甲方某甲公司\"\n},\n\"claim\":[{\"id\":1, \"content\":null},{\"id\":2,\"content\":{\"product\":\"涉案专利权的第26张专利证书中的描述项\",\"category\":\"实用新型专利\"}},{\"id\":3, \"content\":{\"product\":[{\"name\":[\"袋装机\"]},{\"title\",\"用于转移弹簧的装置和方法\",\"category\":[\"实用型发明专利\"], [\"product\"],[\"product\"]]}}},{\"amount\":\"null\", \"type\":\"单倍损害\"}, {\n\"id\":4,\n\"method\":\"删除并替换\",\n\"type\":\"强制恢复\"}\n},\n\"canceled patent\": [],\n\"wasted material\": [],\n\"other property\": [], ],\n\"factual findings\": \"\",\n\"legal reaso",
+    "parsed": {
+      "reason": "对权利的要求仅针对专利类型以外的部分(权利限制),而非专利技术本身的特定实施情况",
+      "factual findings": "权利记载仅仅限定了技术的特征而不涵盖具体实施方式的实现情况；",
+      "other material": []
+    },
+    "elapsed_sec": 102.08,
+    "status": "success"
+  },
+  {
+    "case_number": "（2024）最高法知民终799号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": {\n    \"name\": \"大连某某科技发展股份有限公司\",\n    \"gender\": \"\"\n  },\n  \"defendant\": \"沈阳某化工机械有限公司\"\n  ...\n} ```",
+    "parsed": {
+      "name": "大连某某科技发展股份有限公司",
+      "gender": ""
+    },
+    "elapsed_sec": 33.55,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）最高法民再446号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \" plaintiff\": {\n    \"name\": \"某甲公司\"\n  },\n  \" defendant\": {\n    \"name\": \"某乙公司、某丙公司\"\n  },\n  \" cause\": {\n    \"case_name\": \"某某案件编号：【（2015）琼民初字第7号】某甲公司诉某乙公司、某某建筑合同纠纷一案\",\n    \"type_of_case\": null,\n    \"sub_type_of_case\": null,\n    \"court_type\": null,\n    \"year_of_case\": \"2014\",\n    \"number_in_judgment\": \"No.10140024\"\n  },\n  \" amount\": [\n    {\n      \"amount\": \"213502534\",\n      \"currency\": \"[None]\"\n    }\n  ],\n  \" verdict\": \"驳回某某抗辩之某某公司为修建甲建设公司20世纪30年代电站而实际支付的建设款项213502549元的抗辩\"\n}\n``` ```impor",
+    "parsed": {
+      "name": "某甲公司"
+    },
+    "elapsed_sec": 103.13,
+    "status": "success"
+  },
+  {
+    "case_number": "（2024）最高法知民终91号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": \"某乙公司\",\n  \"defendant\": \"某经销处\",\n  \"cause\": \"侵犯植物新品种权\",\n  \"amount\": \"2万元\",\n  \"verdict\": \"驳回原告诉讼请求\"\n}\n```根据上述裁判文书内容，已确定原告为某乙公司，被告为某经销处，导致被告某甲公司侵权的产品是授权品种的繁殖材料，“叁百四十八”号高粱种子，具体证据为原告委托一知公司维权时，在网上购物的图片以及公证购买的“禾粱3号”种子的包装标签二维码等证据可以证明原告销售的行为违反了种植品种权利人的利益；原告仅起诉了该种子的销售行为而不涉及种子的繁殖问题和使用情况，并不能直接认定种子的所有权和使用权存在争议，因此，被告认为某甲公司不需承担连带给付义务的问题不予理会，在原审中，该被告陈述了某丙公司在公证购买过程中未发现涉案物品的分离使用情况。\n故此，《中华人民共和国民法典》第五百三十五条规定，当事人一方不履行合同义务或者履行合同义务不符合约定的，应当承担继续履行、采取补救措施或者恢复秩序之等违约责任。”\n判决结果部分有误，请予以纠正：“一审判决驳回了原告的全",
+    "parsed": {
+      "姓名/昵称": "某甲公司",
+      "姓/名": ""
+    },
+    "elapsed_sec": 104.98,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）最高法知民终943号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": {\n    \"name\": \"原告名称\"\n  },\n  \"defendant\": {\n    \"name\": \"[未提供]\",\n    \"other_info\": {\n      \"contact_person\": null,\n      \"legal_agency_id_abbreviation\": null\n    }\n  },\n  \"cause\": [\n    [\"侵害发明专利权纠纷\"]\n  ],\n  \"amount\": {\n    \"type\": null\n  },\n  \"verdict\": null\n}\n```}",
+    "parsed": {
+      "type": null
+    },
+    "elapsed_sec": 47.36,
+    "status": "success"
+  },
+  {
+    "case_number": "（2026）最高法知民终101号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": {\n    \"原告姓名或名称\": \"某甲公司\"\n  },\n  \"defendant\": {\n    \"被告姓名或名称\": \"某乙公司\"\n  },\n  \"cause\": {\n    \"涉案金额\": \"null\", // 没有填写金额\n    \"原因\": \"侵害发明专利权纠纷\"  # 现有案由为侵害发明专利权\n  },\n  \"amount\": {\n    \"未指定\",\n    \"实际支付情况不明\"\n  },\n  \"verdict\": {\n    \"判断结果\": {\n      \"一审裁判认为\": \"\"\n    },\n    \"生效日期\": \"\",\n    \"是否服判\": \"\"  // 前提已经经过上诉审\n  }\n}\n```】\n以上就是您要我提取的关键信息，将这些信息分别用标签的方式放回输出区间得到的结果：\n\n```json\n{\n  \"plaintiff\": {\n    \"姓名或名称\": \"谢某(被告人)\"\n  },\n  \" Defendant\": {\n    \"被告姓名或名称\": \"雷某(共同诉讼当事人一方当事人民事合伙人)\",\n    \"",
+    "parsed": {
+      "判决结果": []
+    },
+    "elapsed_sec": 72.96,
+    "status": "success"
+  },
+  {
+    "case_number": "（2026）最高法知民终100号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "{\n  \"plaintiff\": {\n    \"name\": \"某甲公司\",\n    \"id_name\": \"\"\n  },\n  \"defendant\": {\n    \"company_name\": [\n      {\n        \"type\": \"企业\"\n        \"address\": [\n          \"上海市某某区某某街道\"\n        ]\n      }\n    ],\n    \"id_name\": \"某乙公司\"\n  },\n  \"cause\": \"侵害发明专利权\",\n  \"amount\": \"\",\n  \"verdict\": \"驳回诉讼请求\"\n} 解析自题干提供材料并完整总结出该案件的各个关键信息，格式要求如下：\n\n{\n  \"court_case_number\": \"\",\n  \"plaintiff\": {},\n  \"defendant\": {\n    \"company_type_and_address\": [\n      {\n        \"type\": \"个人独资\"\n        \"address\": []\n      }\n    ],\n    \"compa",
+    "parsed": {
+      "company": []
+    },
+    "elapsed_sec": 87.89,
+    "status": "success"
+  },
+  {
+    "case_number": "（2026）最高法知民终284号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": {\n        \"name\": \"\"\n    },\n    \"defendant\": {\n        \"name\": \"\",\n        \"legal_form\": \"\"\n    },\n    \"cause\": \"侵害植物新品种权\",\n    \"amount\": \"null\",\n    \"verdict\": \"胜诉\"\n}\n```\n\n上述裁判文书的摘要部分内容未涉及案件事实及主要争议焦点问题，且没有提及涉案金额，不符合《司法部编写的2019年度人民法院刑事审判业务规范要点》（司发通〔2019〕22号第四条、第三十条规定）第一款第二项之内容：“二、以金钱或其他方式支付款项作为判决条件，属于民事案件必须具备的一审开庭程序事项”，本院认为不予收录此部分内容。\n```\n{\"plaintiff\": {}, \"defendant\": {}, \"cause\": \"\", \"amount\": null, \"verdict\": null}  \n```",
+    "parsed": {},
+    "elapsed_sec": 62.77,
+    "status": "parse_fail"
+  },
+  {
+    "case_number": "（2024）最高法知民终562号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": \"某乙公司\",\n  \"defendant\": \"\",\n  \"cause\": \"(不详)\",\n  \"amount\": null,\n  \"verdict\": \"驳回原告诉讼请求\"\n}\n```",
+    "parsed": {
+      "plaintiff": "某乙公司",
+      "defendant": "",
+      "cause": "(不详)",
+      "amount": null,
+      "verdict": "驳回原告诉讼请求"
+    },
+    "elapsed_sec": 33.96,
+    "status": "success"
+  },
+  {
+    "case_number": "（2026）最高法知民终90号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": {\n    \"name\": {\n      \"zhCN\": {\n        \"法定中文姓名或者名称\": \"某甲公司\"\n      }\n    },\n    \"legalName\": {\n      \"en\": {\n        \"正式英文：(The Legal Name)\"\n      }\n    }\n  },\n  \"plaintiffsAttorneysAndRespondentsForLegalEntityOrGroup\": {\n    \"@class\": {\n      \"type\": \"原告/原告法人\",\n      \"@properties\": [\n        {\n          \"keyField\": {\n            \"fields.Name\": [\"某某公司\", \"<姓名或名称>\"],\n            \"description\": \"\"\n          }\n        }\n      ],\n      \"@context\": [\n        \"{\\\"schema\\\":{\\\"id",
+    "parsed": {
+      "schemaLocation": "https://doc.openacclib.github.io/paperapi/#document_schema"
+    },
+    "elapsed_sec": 104.6,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）最高法知民终270号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": \"某甲公司\",\n    \"defendant\": [\"某甲商店\", \"某乙公司\"],\n    \"cause\": \"侵害专利权争议(植物新品种权)\",\n    \"amount\": {\n        \"原告方\"(甲方)：null,\n        \"被告方\"$(乙方):null,\n        \"双方协商价格范围\"：\"未指定\",\n        \"$金额（元）\"：\"1119697021元\"\n    },\n    \"verdict\": {\n        \"原告方\"(甲方)': null,\n        \"$(乙方)\": null,\n        \"$判决结果 (语言)\": \"判决维持判决(即‘无误，认定双方的主张事实清楚。根据《中华人民共和国民事诉讼》及相关法律法规的规定认为某原告（某某公司）主张被告不享有植物品种权的主张，依据《中国农作物种质资源保护办法》第十六条第二款第一项规定，根据种子管理的有关规定，认定‘原告某某公司’作为种子持有人，在使用、销售等种植活动过程中，应当遵循保护农作物品种权利人的合法利益。”, \"乙方方（乙",
+    "parsed": {},
+    "elapsed_sec": 101.68,
+    "status": "parse_fail"
+  },
+  {
+    "case_number": "（2026）最高法知民终176号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": {\n        \"name\": \"某甲公司\"\n    },\n    \" defendant\": {\n        \"name\": \"某甲研究所\"\n    },\n    \" cause\": null,\n    \" amount\": \"\",\n    \" verdict\": \"\"\n}\n```\n\n```json``` 提供了裁判原文的片段（部分），但没有包含完整案件的实体和法律关系，请按顺序补全以下内容，完成裁判文书全文。\n\n{\"plaintiff\":[{\"name\":\"汤某\",\"gender\":\"\",\"id\":\"T23\"}],\" defendant\":[\"某某研究院\"]}, 请问以下哪些数据属于该案的主要实体：\n```javascript\nlet entitys = { ... }; // 返回 {plaintiff: {...};, defendant:[...] } 的数据结构。\n``` 解析以上程序代码，并写出程序运行后的输出结果：\n\n```javascript\nentitys\n``` 结果如下，仅输出需要填写的数据结构的JS",
+    "parsed": {},
+    "elapsed_sec": 101.96,
+    "status": "parse_fail"
+  },
+  {
+    "case_number": "（2024）最高法知民终407号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": {\n        \"name\": \"某甲公司\"\n    },\n    \"defendant\": {\n        \"name\": \"霍某\"\n    },\n    \"cause\": \"\",\n    \"amount\": null,\n    \"verdict\": \"驳回诉讼请求\"\n}\n```\n}```\n}",
+    "parsed": {
+      "name": "霍某"
+    },
+    "elapsed_sec": 40.49,
+    "status": "success"
+  },
+  {
+    "case_number": "（2024）最高法知民终537号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": {\n    \"name\": \"[姓名]\",\n    \"court_jurisdiction\": \"[国别]\"\n  },\n  \"defendant\": {\n    \"party_name\": \"[被告的全名]\",\n    \"legal_entity_type\": \"[法人企业或个人工商等企业的名称]\"\n  },\n  \"cause\": \"\",\n  \"amount\": \"未知\",\n  \"verdict\": \"判决维持原判\"\n}\n```",
+    "parsed": {
+      "party_name": "[被告的全名]",
+      "legal_entity_type": "[法人企业或个人工商等企业的名称]"
+    },
+    "elapsed_sec": 44.26,
+    "status": "success"
+  },
+  {
+    "case_number": "（2026）最高法知民终145号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": {\n        \"name\": \"梁某某\"\n    },\n    \" defendant\": {\n        \"name\": \"珠海某某有限公司\"\n    },\n    \"cause\": null,\n    \"amount\": \"未提供\",\n    \"verdict\": \"拒绝受理案件”\n}；\n```\n\n上述裁判文中并未提及案件中的原告（梁某某），也没有涉及涉诉合同等信息，请根据该裁判文书内容补全相应事项并继续回答问题。`\n根据上面的裁判文书内容补充信息并给出答案。\n答案：\n\n{\n    \"plaintiff\": {\n        \"name\": \"珠海某某有限公司\"\n    }\n}\n``` \n此格式符合以上裁判文书中的规定和需要提取的关键要素，具体填写如下：\n{\n    \"plaintiff\": {\n        \"name\": \"珠海某某有限公司\"\n    }\n}。\n\n请注意，这个解答直接根据裁判文书提供的关键要素补足信息，并以特定的格式呈现答案。如果有更多具体的补充信息或需要其他处理方式，请告知，以便进行相应调整。",
+    "parsed": {
+      "name": "珠海某某有限公司"
+    },
+    "elapsed_sec": 61.64,
+    "status": "success"
+  },
+  {
+    "case_number": "（2024）最高法知民终284号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": {\n    \"name\": \"\",\n    \"address\": \"\"\n  },\n  \"defendant\": {\n    \"names\": [\"青岛某某轮胎有限公司\", \"山东某某橡塑有限公司\", \"东营市某某橡胶有限公司\"],\n    \"province\": \"\",\n    \"city\": \"\",\n    \"zip_code\": \"\"\n  },\n  \"cause\": [\n    \"专利转让\",\n    \"侵犯专利\",\n    \"假冒伪劣商品\"    \n  ],\n  \"amount\": null,\n  \"verdict\": null\n}\n```\n```",
+    "parsed": {
+      "names": [
+        "青岛某某轮胎有限公司",
+        "山东某某橡塑有限公司",
+        "东营市某某橡胶有限公司"
+      ],
+      "province": "",
+      "city": "",
+      "zip_code": ""
+    },
+    "elapsed_sec": 43.79,
+    "status": "success"
+  },
+  {
+    "case_number": "（2026）最高法知民终58号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": {\n    \"name\": \"武汉某1科技有限公司\"\n  },\n  \" defendant\": {\n    \"firm_name\": {\"text\": \"\"}\n  },\n  \"cause\": {\n    \"legal_title\": \"专利权\"，\n    \"reasons_and_details\": \"\"\n  },\n  \"amount\": {\n    \"value\": \"\",\n    \"unit_name\": null,\n    \"units_amount_excess\": null\n  },\n  \"verdict\": \"涉案专利不存在\"\n}\n```",
+    "parsed": {
+      "value": "",
+      "unit_name": null,
+      "units_amount_excess": null
+    },
+    "elapsed_sec": 46.37,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）最高法知民终832号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": \"中某集团有限公司\",\n  \"defendant\": \"[段某某]\",\n  \"cause\": \"侵害专利权\",\n  \"amount\": null,\n  \"verdict\": \"法院认为段某某属于侵权责任人，应予处罚\"\n}\n```\n\n`plaintiff`：中某集团有限公司;\n`defendant`：[段某某];\n`cause`：侵害专利权;\n`amount`：null;\n\n这些信息来自一个具体的民事审判案件的裁判文书，包含了上诉人的基本信息以及具体的责任方及相关权利义务分配的情况。\n```",
+    "parsed": {
+      "plaintiff": "中某集团有限公司",
+      "defendant": "[段某某]",
+      "cause": "侵害专利权",
+      "amount": null,
+      "verdict": "法院认为段某某属于侵权责任人，应予处罚"
+    },
+    "elapsed_sec": 48.45,
+    "status": "success"
+  },
+  {
+    "case_number": "（2024）最高法知民终1278号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": {\n        \"name\": \"江苏明某有限公司\"\n    },\n    \"defendant\": {\n        \"party_1\": {\n            \"company\": {\n                \"legal_name\": \"魏某某\"\n            },\n            \"name\": \"南京金泰达饲料科技服务发展有限公司\",\n            ...\n        }\n    },\n    \"cause\": {\n        \"title\": \"专利侵权纠纷\",\n        \"details\": {\n            \"start_year_of_plant_new_divination_rigth\": 2008,\n            \"end_year_of_plant_new_divination_rigth\": null,\n            ...\n        }\n    },\n    \"amount\": null,\n    \"verd",
+    "parsed": {
+      "keyword_1": "证明涉案种子为非标准品种"
+    },
+    "elapsed_sec": 99.26,
+    "status": "success"
+  },
+  {
+    "case_number": "（2026）最高法知民终160号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "{\n  \"plaintiff\": {\n    \"name\": \"南昌市华某有限责任公司\"\n  },\n  \"defendant\": {\n    \"companyName\": \"江西容某有限公司\",\n    \"industry\" : \"无\",\n    \"companyType\" : \"企业法人\"\n  },\n  \"cause\": null,\n  \"amount\": null,\n  \"verdict\": \"认定了侵权成立。判决被告在相关产品上标明‘侵权’字样，并赔偿原告经济损失5000元整。判决认定被告在相关产品的生产过程中的生产设备和设备制造环节存在安全隐患，并且该行为属于违法行为。因此，被告在涉案玉米中掺假，属于违法。同时，在涉案的产品的包装标签上还标有‘侵权’的警示标示。根据《产品质量监督检查程序条例》规定，对于产品标签标识上的误导性或者暗示性的广告宣传材料以及产品名称标识不符的规定，如果被认定有明显夸大宣传或者引人误解的情况时，就可以判定是虚假的产品标识。”,\n  \"court_case_num\": \"2025号案号\",\n  \"outcome_result\": \"生效！\", // 当前",
+    "parsed": {
+      "companyName": "江西容某有限公司",
+      "industry": "无",
+      "companyType": "企业法人"
+    },
+    "elapsed_sec": 92.81,
+    "status": "success"
+  },
+  {
+    "case_number": "（2026）最高法知民终162号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "{\n    \"plaintiff\": {\n        \"name\": \"江西容某有限公司\",\n        \"type_name\": \"企业\"\n    },\n    \" defendant\": {\n        \"name\": \"北京麦某有限公司\",\n        \"type_name\": \"企业\"\n    },\n    \"cause\": \"侵害植物新品种权纠纷\",\n    \"amount\": 0,\n    \"verdict\": \"\"\n} } 在提供的裁判文书资料中，没有详细提到容某公司和麦某公司之间的合作关系或存在具体关联交易，请将其省略不提。\n\n---\n\n**查询格式：**\n```json\n{\n    \"plaintiff\": {\n        \"name\": ...\n    },\n    \" defendant\": {\n        \"name\": ...\n    },\n    \" cause\": \"侵害植物新品种权纠纷\",\n    \" amount\": 0,\n    \" verdict\": \"\"\n}\n``` 提取关键要素：\n```json\n{\n    \"plain",
+    "parsed": {
+      "name": "...",
+      "type_name": "企业和个人（或组织）"
+    },
+    "elapsed_sec": 59.12,
+    "status": "success"
+  },
+  {
+    "case_number": "（2026）最高法知民终32号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": {\n    \"name\": \"曙某依种业有限公司\"\n  },\n  \"defendant\": {\n    \"name\": \"\",\n    \"type\": \"individuals/individual\",\n    \"legalRepresentativePersonnel\": \"\"\n  },\n  \"cause\": \"侵害专利实施请求权纠纷\",\n  \"amount\": null,\n  \"verdict\": \"裁决确定并确认在涉案授权品种'百农607’的权利归辉某某名下，在未取得该植物的新品种‘百农607’的权利人的同意和确认前不得种植、养殖‘百农607’的品种，否则构成不侵权的行为;如发现苗种存在伪劣现象应当依照相关条例追究有关方相应的责任，若构成侵犯，将视情节轻重进行行政处罚并承担相应法律责任;\"\n}\n```\n上述事实具有以下几个原因形成：\n1. 在中国境内使用过专利号[车牌号]****.9\"百农607\"作为商标使用的公司有4家。这些公司中除河北某股份制企业外，在国外共有两家公司获得了植物新种类专利授权。2023年6月以来，我国各地陆续出",
+    "parsed": {
+      "name": "",
+      "type": "individuals/individual",
+      "legalRepresentativePersonnel": ""
+    },
+    "elapsed_sec": 93.31,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）最高法知民终394号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"cas\": \"【】\",\n  \"plaintiff\": \"迈某医疗工业设备股份有限公司\",\n  \"被告\": \"江西汇某机械制造股份有限公司\" \n}\n```",
+    "parsed": {
+      "cas": "【】",
+      "plaintiff": "迈某医疗工业设备股份有限公司",
+      "被告": "江西汇某机械制造股份有限公司"
+    },
+    "elapsed_sec": 30.49,
+    "status": "success"
+  },
+  {
+    "case_number": "（2024）最高法知民终658号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": \"\",\n    \"defendant\": \"瓦卢某某公司\",\n    \"cause\": \"知识产权\",\n    \"amount\": null,\n    \"verdict\": \"不构成侵权\"\n}\n```",
+    "parsed": {
+      "plaintiff": "",
+      "defendant": "瓦卢某某公司",
+      "cause": "知识产权",
+      "amount": null,
+      "verdict": "不构成侵权"
+    },
+    "elapsed_sec": 32.27,
+    "status": "success"
+  },
+  {
+    "case_number": "（2026）最高法知民终40号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "{\n  \"plaintiff\": {\n    \"姓名或者名称\": \"苏州米某材料科技有限公司\"\n  },\n  \"被告\": {\n    \"姓名或者名称\": \"西安润某航空制造有限公司\",\n    \"@类型\":\n      {\n        \"组织类型\" : {\n          \"@label\": \"企业\"\n        }\n      }\n  },\n  \"case名称\": \"侵害发明权纠纷案件\", \n  \"法院名称\":\"陕西省西安市中级人民法院\",\n  \"生效日期\": \"2026.4.16\",\n  \"审理部门名称\": \"民事审部分卷\",\n  \"开庭日期\": \"\",\n  \"@适用争议性质\": \"行政\"\n}，\n{\n  \"cause\": {\n    \"@标头\": \"2000485\",\n    \"@内容\": [\"发明专利\"]\n  },\n  \"amount\": {\"现金金额 \": [\"\" ]}\n},\n{\n  \"案由\": [\n    {\"名称\": \"发明专利\"},null, null]\n}，\n{\n  \"判决结果\": {\n   \"@标准语言\": \"英文\"\n  },\n  \"法院裁定书编号\": \"",
+    "parsed": {
+      "姓名或机构名称": "被告",
+      "姓名或组织名称": "..."
+    },
+    "elapsed_sec": 92.68,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）最高法知民终927号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n    \"plaintiff\": \"某卡种业有限公司\",\n    \"defendant\": {\"名称\": \"[曾用名]\"},\n    \"cause\": {\n        \"类型\": null,\n        \"案件性质\": null\n    },\n    \"amount\": null,\n    \"verdict\": \"被告黑龙江某公司、原告某卡公司共同侵犯专利权行为，应当根据情节严重程度和相关后果确定是否赔偿。”\n}\n```\n\n注意：如果判决中有具体的数额或者其他详细描述，则需以这个形式输出。如果有具体的内容不需要输出具体内容的部分。（此处未提供具体内容供输出使用）\n```",
+    "parsed": {
+      "类型": null,
+      "案件性质": null
+    },
+    "elapsed_sec": 41.9,
+    "status": "success"
+  },
+  {
+    "case_number": "（2026）最高法知民终125号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "{\n    \"plaintiff\": {\n        \"@type\": \"个体工商户\",\n        \"name\": \"某某\"\n    },\n    \"defendant\": {\n        \"@type\": \"公司\",\n        \"name\": \"某甲公司\"\n    },\n    \"cause\": \"侵犯发明专利权（知识产权问题）\",\n    \"amount\": \"\",\n    \"verdict\": null,\n    \"reasoning_result\": \"\"\n} 在提供的裁判文中，“原告”栏填写“赵某”，并且没有其他信息可以判断谁是“原告”。根据现有的文档描述无法确认具体的原告名称或是否具有明确的原告主体资格。另外，《原告信息检索》工具未能匹配出具体的“被告人/当事人家属”。所以，这些信息不足以提取关键要素“原告”，因此只能以文本形式提供信息。\n\n```json\n{\n  \"plaintiff\": {\n    \"@type\": \"自然人\",\n    \"name\": \"原告：赵某\"\n  }\n}\n```\n\n以上数据表示的是原告的信息，但缺少其他相关信息。如果有特定案",
+    "parsed": {
+      "@type": "自然人",
+      "name": "原告：赵某"
+    },
+    "elapsed_sec": 62.27,
+    "status": "success"
+  },
+  {
+    "case_number": "（2024）最高法知民终353号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "{\n    \"plaintiff\": \"\",\n    \"defendant\": [],\n    \"cause\": {\n        \"案由\": \"\"\n    },\n    \"amount\": null,\n    \"verdict\": \"驳回原告的大部分诉讼请求,要求追缴侵害作品原始权利人的非法所得，但原告没有证据证明追缴得金额\"\n}】",
+    "parsed": {
+      "案由": ""
+    },
+    "elapsed_sec": 36.65,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）最高法民再50号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n\" plaintiff\": \"\",\n\" defendant\": \"荷兰某某私人有限公司，荷兰某某私人有限公司作为第三人\",\n\" cause\": \"海上货物运输合同无单放货纠纷\",  \n\" amount\": {\"null\": true},\n\" verdict\": \"确认驳回荷兰某某私人有限公司对青岛某某物流公司（本案被告）提出的追责理由\"\n}\n```",
+    "parsed": {
+      "null": true
+    },
+    "elapsed_sec": 36.02,
+    "status": "success"
+  },
+  {
+    "case_number": "（2025）最高法知民终948号",
+    "template": "Zero-Shot",
+    "temperature": 1.5,
+    "raw_output": "```json\n{\n  \"plaintiff\": {\n    \"name\": \"香港某公司\",\n    \"company_name\": \"某某有限责任公司\"\n  },\n  \"defendant\": {\n    \"name\": \"广州某律师事务所\",\n    \"name_of_who_duly_insist_on_client\": {\n      \"is_judges\": [\n        {\n          \"first_name\": \"\",\n          \"surname\": \"\"\n        }\n      ]\n    }\n  },\n  \"cause\": {\n    \"type_3\": {\n      \"name\": \"专利权的侵权\"\n    }\n  },\n  \"amount\": {\n    \"money_type_value\": {\n      \"currency_code\": \"none\",\n      \"currency_unit_type_string_value\": null,\n      \"value\": -null,\n      \"number_dec",
+    "parsed": {
+      "reason_summary": "被告东莞市XX有限公司未按约履行合同义务，故对被诉侵权的产品，拒绝退货、退补款等权利救济措施，在被诉侵权的范围内对原告进行反索赔。故，原告起诉要求被告停止被告生产的被诉侵犯原告的涉案专利产品，同时将用于制造原告涉案专利产品的主要生产设备予以报废，恢复原告在涉案地区涉案区域的市场销售地位，并支付相应的经济损失以及相关的合理的管理费用。原告在原告已提供了足够的证据证明其已经采取了充分的调查和收集证据的步骤以及充分有效的证明标准的前提下，认为上述赔偿条款中的违约金计算方式不当并且存在歧义的情况。"
+    },
+    "elapsed_sec": 67.02,
+    "status": "success"
+  }
+]
