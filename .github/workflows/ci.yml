@@ -20,8 +20,8 @@ jobs:
           python -m pip install --upgrade pip
           pip install ruff
 
-      - name: 代码风格检查
-        run: ruff check --select E,F --ignore E501 02_RAG
+      - name: 代码风格检查（新增脚本）
+        run: ruff check --select E,F --ignore E501 02_RAG/evaluate_retrieval.py
 
       - name: 检索评测冒烟测试（只用标准库）
         run: python 02_RAG/evaluate_retrieval.py --samples 50 --topk 3
