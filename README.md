@@ -1,5 +1,9 @@
 # 司法 AI 助手：提示工程、RAG、SFT 与 DPO
 
+[![CI](https://github.com/wansiiming/judicial-ai-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/wansiiming/judicial-ai-assistant/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 围绕裁判文书和法条问答的四个递进实验：提示工程要素抽取 → RAG 法条检索增强 → QLoRA 指令微调 → DPO 安全偏好对齐。
 
 ## 实验内容
@@ -87,3 +91,10 @@ python test_dpo.py
 - 用 RAG 把法条检索结果注入提示词，降低模型凭空回答
 - 用 QLoRA 在单卡上完成司法要素抽取微调
 - 用 DPO 对比偏好对齐前后的安全性和回答质量
+
+## 局限与后续
+
+- 检索目前是字符二元组 TF-IDF，同义表达召回有限；下一步换 BGE 向量检索，
+  用 `evaluate_retrieval.py` 的同口径指标对比
+- SFT / DPO 只上传了脚本，没有导出训练损失和评测分数，原因是权重与日志体积过大
+- 评测集是从法条原文截取的片段，属于链路自检，还不能代表真实提问下的检索质量
